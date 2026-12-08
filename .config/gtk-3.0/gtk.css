@@ -3,7 +3,7 @@ window,
 window.background,
 window.csd,
 decoration {
-    background-color: transparent;
+    /* background-color: transparent; */
 }
 
 /* Apply rounded corners cleanly to the CSD frame and headerbar */
