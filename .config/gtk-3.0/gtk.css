@@ -1,0 +1,25 @@
+/* Force outer window and decoration layers to be transparent */
+window,
+window.background,
+window.csd,
+decoration {
+    background-color: transparent;
+}
+
+/* Apply rounded corners cleanly to the CSD frame and headerbar */
+decoration,
+window.csd {
+    border-radius: 12px;
+}
+
+headerbar {
+    border-radius: 12px 12px 0 0;
+}
+
+/* Fix black corners on right-click context menus and dropdowns */
+menu,
+.csd .menu,
+.csd .dropdown,
+.csd .context-menu {
+    border-radius: 0px;
+}
